@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="14" height="21" viewBox="0 0 14 21">
+  <g id="phone" transform="translate(-6 -1)">
+    <path id="Path_33985" data-name="Path 33985" d="M17.9,22H8.1A2.1,2.1,0,0,1,6,19.9V3.1A2.1,2.1,0,0,1,8.1,1h9.8A2.1,2.1,0,0,1,20,3.1V19.9A2.1,2.1,0,0,1,17.9,22ZM8.1,2.4a.7.7,0,0,0-.7.7V19.9a.7.7,0,0,0,.7.7h9.8a.7.7,0,0,0,.7-.7V3.1a.7.7,0,0,0-.7-.7Z" transform="translate(0 0)" fill="#623f22"/>
+    <path id="Path_33986" data-name="Path 33986" d="M19.3,6.4H6.7A.7.7,0,1,1,6.7,5H19.3a.7.7,0,0,1,0,1.4Z" transform="translate(0 -1.2)" fill="#623f22"/>
+    <path id="Path_33987" data-name="Path 33987" d="M19.3,24.4H6.7a.7.7,0,0,1,0-1.4H19.3a.7.7,0,0,1,0,1.4Z" transform="translate(0 -6.6)" fill="#623f22"/>
+    <rect id="Rectangle_26373" data-name="Rectangle 26373" width="1.4" height="1.4" transform="translate(12.3 18.5)" fill="#623f22"/>
+  </g>
+</svg>

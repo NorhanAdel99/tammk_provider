@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="109" height="109" viewBox="0 0 109 109">
+  <defs>
+    <pattern id="pattern" preserveAspectRatio="none" width="100%" height="100%" viewBox="0 0 32 32">
+      <image width="32" height="32" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABHNCSVQICAgIfAhkiAAAATFJREFUWEftlc0KgkAQx2cVoXoKjx2rc72BEJ18inqYegpPJfgGda9jR98iQdptUoQQd2dWBAl2YQ+uOvPb/3wJGHmJkf2DA3AKOAWsFVBRtAbfP4IQc9zTqoyVeuF+wvt9EFl2syltKwC13d7B8xZGB1LeRZquuBBsALXbvdDohGUYFRGXy4zzLQuAdfO2NykfqMSSgiABqpgHwbXTUBjWx3ne7acsN1RO0ACmuMdx7ThJugEYKtAApthTAIxc4AAobRwpAPxRnM9GH38BoC8/KgkBClSgblaaRSvAaT4664MkoakMqRwYogyrVq9TwQTAuP3XNhmCRl2rVsyIfWOXDWBU4jcHmDfvBVBB1OP4hFNxjo/NcCpAyu843lOtt52vVgqYyqnvOwfgFHAKjK7AByWRgCHt8MZIAAAAAElFTkSuQmCC"/>
+    </pattern>
+  </defs>
+  <rect id="animation_lo42w859" width="109" height="109" fill="url(#pattern)"/>
+</svg>

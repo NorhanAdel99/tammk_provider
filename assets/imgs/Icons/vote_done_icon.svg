@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="21.5" height="27.689" viewBox="0 0 21.5 27.689">
+  <g id="vote_done_icon" transform="translate(-7.807 -0.739)">
+    <path id="Path_81024" data-name="Path 81024" d="M28.946,5.643a1.284,1.284,0,0,0-.524-1.736L22.8.891a1.285,1.285,0,0,0-1.736.524L16.78,9.4a1.281,1.281,0,0,0,.524,1.736l5.62,3.014a1.289,1.289,0,0,0,1.736-.524ZM24.193,7.891a17.132,17.132,0,0,0-2.04,1.824.653.653,0,0,1-1.1-.18c-.176-.4-.774-1.549-.994-1.97a.233.233,0,0,1,.082-.3c.6-.379,1.408.658,1.657,1.01A18.807,18.807,0,0,1,23.44,6.842,3.815,3.815,0,0,1,26.567,5.82a.233.233,0,0,1,.074.423c-.643.414-1.923,1.247-2.449,1.647Z" transform="translate(-4.308 0)" fill="#1c391a"/>
+    <path id="Path_81025" data-name="Path 81025" d="M22.272,26.8l6.282,2.631-10,4.187-10-4.187,5.484-2.3" transform="translate(0 -13.907)" fill="none" stroke="#1c391a" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+    <line id="Line_350" data-name="Line 350" x1="4.246" y1="1.778" transform="translate(16.433 14.631)" fill="none" stroke="#1c391a" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+    <path id="Path_81026" data-name="Path 81026" d="M8.557,32.438v7.393a.986.986,0,0,0,.606.909l9.013,3.774a.986.986,0,0,0,.762,0l9.013-3.774a.986.986,0,0,0,.606-.909V32.438" transform="translate(0 -16.918)" fill="none" stroke="#1c391a" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+    <line id="Line_351" data-name="Line 351" y2="7.966" transform="translate(18.556 19.707)" fill="none" stroke="#1c391a" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+  </g>
+</svg>

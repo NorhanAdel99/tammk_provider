@@ -1,0 +1,771 @@
+{
+  "nav": {
+    "home": "الرئيسية",
+    "orders": "طلباتي",
+    "regularOrders": "طلبات عادية",
+    "scheduledOrders": "طلبات مجدولة",
+    "favorites": "المفضلة",
+    "wallet": "المحفظة",
+    "points": "نقاط المكافئات",
+    "about": "عن مروج",
+    "contact": "تواصل معنا",
+    "search": "ابحث عن منتج...",
+    "lang": "العربية",
+    "loginBtn": "تسجيل الدخول / جديد",
+    "cart": "سلتي",
+    "currency": "ر.س",
+    "notifications": "الاشعارات",
+    "search_no_results": "لا يوجد نتائج",
+    "profile": {
+      "profile": "الملف الشخصي",
+      "settings": "اعدادات الحساب",
+      "delete_account": "حذف الحساب",
+      "financial": "الحسابات المالية",
+      "complaints": "الشكاوى والمقترحات",
+      "wallet": "المحفظة",
+      "my_addresses": "عناويني",
+      "about": "عن التطبيق",
+      "privacy": "سياسية الخصوصية",
+      "notifications_active": "تفعيل الاشعارات",
+      "terms_policy": "شروط وسياسية الاستخدام",
+      "faq": "الاسئلة الشائعة",
+      "terms": "الشروط والاحكام",
+      "rate": "قيمنا",
+      "delegate_register": "تسجيل كمندوب",
+      "provider_register": "التسجيل كمقدم خدمة",
+      "faqs": "الاسئلة المتكررة ",
+      "logout": "تسجيل خروج"
+    },
+    "shipping": {
+      "text": "الشحن مجانا",
+      "text2": "للطلبات بقيمة",
+      "text3": "ريال فاكثر"
+    }
+  },
+
+  "moreBtn": {
+    "more": "عرض المزيد",
+    "all": "عرض الكل",
+    "detailes": "عرض التفاصيل"
+  },
+  "modals": {
+    "search": {
+      "header": "بحث",
+      "placeholder": "ابحث عما تريد.."
+    },
+    "reason": {
+      "header": "سبب إلغاء الطلب ؟",
+      "confirmBtn": "نعم, الغاء",
+      "btn": "تراجع"
+    },
+    "rate": {
+      "header": "قم بتقييم المتجر",
+      "placeholder": "برجاء ادخال تقييمك علي المتجر",
+      "btn": "ارسل التقييم"
+    },
+    "country": {
+      "header": "الدولة",
+      "btn": "اختيار الدولة"
+    },
+    "city": {
+      "header": "المدينة",
+      "btn": "اختيار المدينة",
+      "noData": "لا يوجد مدن لهذه الدولة",
+      "return": "العودة للدول"
+    },
+    "location": {
+      "header": "موقعي",
+      "btn": "حفظ الموقع"
+    },
+    "address": {
+      "header": "عنوان التوصيل",
+      "btn": "تحديد الموقع"
+    },
+    "return": {
+      "header": "تم ارسال طلب الارجاع بنجاح",
+      "desc": "يمكنك متابعة الطلب او التوجه للرئيسية",
+      "btn": "الرئيسية",
+      "Continue": "متابعة الطلب"
+    },
+    "new_address": "اضافة عنوان اخر",
+    "add_new_address": "اضافة عنوان جديد",
+    "confirm_add": "تأكيد الاضافة",
+    "address_name": "اسم العنوان",
+    "enter_address_name": "ادخل اسم العنوان",
+    "done": {
+      "header": "طلب سحب رصيد",
+      "text": "تم ارسال رسالتك بنجاح",
+      "cancelDone": "تم إلغاء الطلب بنجاح",
+      "returnDone": "تم ارسال طلب ارجاع بنجاح",
+      "rateDone": "تم ارسال تقييمك بنجاح",
+      "addDone": "تم إضافة المنتج للسلة بنجاح",
+      "changePhone": "تم تغيير رقم الجوال بنجاح",
+      "changePass": "تم تغيير كلمة المرور بنجاح",
+      "orderDone": "تم اتمام الطلب بنجاح",
+      "btn": "العودة للرئيسية",
+      "orderBtn": "استكمال الطلب",
+      "followBtn": "متابعه الطلب",
+      "scrollBtn": "استكمال التصفح"
+    },
+    "deleteAccount": {
+      "header": "حذف الحساب",
+      "text": "هل انت متاكد من تأكيد حذف الحساب ؟",
+      "returnBtn": "تراجع",
+      "deleteBtn": "تأكيد الحذف"
+    },
+    "bankAccount": {
+      "header": "بيانات الحساب البنكي",
+      "text": "برجاء تعبئة البيانات التالية لسحب الرصيد",
+      "form": {
+        "name": "إسم صاحب الحساب",
+        "bankName": "إسم البنك",
+        "accountNum": "رقم الحساب البنكي",
+        "ibanNum": "رقم الايبان",
+        "amount": "المبلغ"
+      },
+      "btn": "ارسل الطلب"
+    },
+    "chargeModal": {
+      "header": "شحن رصيد",
+      "text": "برجاء أدخال المبلغ لشحن الرصيد"
+    },
+    "rateModal": {
+      "header": "تقييمات سابقة",
+      "text": "مراجعه من",
+      "value": "القيمة",
+      "btn": "الرجوع"
+    }
+  },
+  "products": {
+    "more": "عرض تفاصيل المنتج",
+    "addToCart": "اضف للسلة",
+    "addedToCart": "تم الاضافة للسلة بنجاح",
+    "removedFromCart": "تم الحذف من السلة بنجاح",
+    "increasedQuantity": "تم زيادة الكمية بنجاح",
+    "decreasedQuantity": "تم تقليل الكمية بنجاح",
+    "addToFav": "اضف للمفضلة",
+    "removeToFav": "حذف من المفضلة",
+    "amount": "الكمية",
+    "color": "اللون",
+    "size": "الحجم",
+    "share": "مشاركة",
+    "dailyValue": "القيمة اليومية",
+    "desc": "الوصف",
+    "available": "متوفر في المتجر",
+    "calories": "السعرات الحرارية",
+    "weight": "وزن المنتج",
+    "brand": "العلامة التجارية",
+    "unit": "جم",
+    "currency": "ر.س",
+    "reviews": "التقييمات",
+    "description": "الوصف",
+    "ChooseVariant": "اختر السمة",
+    "variants": "السمات",
+    "quantity": "الكمية",
+    "related_products": "المنتجات ذات صلة",
+    "added_to_cart":"تم الاضافة للسلة بنجاح",
+    "added_to_cart_caption":"يمكنك متابعة الطلب او التوجه للرئيسية",
+    "Continue_shopping": "متابعة التسوق",
+    "max_quantity": "تم الوصول الى الحد الاعلى للكمية"
+  },
+  "subscribeMail": {
+    "header": "اشترك في القائمة البريدية",
+    "contactItems": {
+      "location": "الموقع",
+      "phone": "رقم الجوال",
+      "mail": "البريد الآلكتروني",
+      "address": "المملكة العربية السعودية"
+    }
+  },
+  "footer": {
+    "storeName": "متجر مروج",
+    "quickLinks": "روابط سريعة",
+    "helpCenter": "الاقسام الاكثر شيوعا",
+    "contactInfo": "معلومات التواصل",
+    "home": "الرئيسية",
+    "cart": "السلة",
+    "orders": "طلباتي",
+    "fav": "المفضلة",
+    "terms": "الشروط والأحكام",
+    "suggestions": "الشكاوى والمقترحات",
+    "contact": "اتصل بنا",
+    "faqs": "أسئلة متكررة",
+    "joinUs": "إشترك معنا",
+    "joinText": "أدخل عنوان البريد الالكترونى أدناه للاشتراك فى النشرة الاخبارية لدينا",
+    "joinPlaceholder": "من فضلك ادخل البريد الالكترونى",
+    "followUs": "تابعنا",
+    "rightsReserved": "جميع الحقوق محفوظة - مروج ",
+    "designedBy": "تصميم بواسطة ",
+    "aait": " مؤسسة أوامر الشبكة"
+  },
+  "sectionHeader": {
+    "advantages": "مزايا متجر مروج",
+    "opinions": "اراء عملائنا",
+    "partners": "شركاء النجاح"
+  },
+  "sectionTitle": {
+    "categories": "الأقسام",
+    "latestAdded": "المضافة حديثا",
+    "faqs": "أسئلة متكررة",
+    "terms": "الشروط والأحكام",
+    "suggestions": "الشكاوى والمقترحات",
+    "formatRequest": "طلب تنسيق",
+    "notifications": "الاشعارات",
+    "login": "تسجيل دخول",
+    "createAccount": "انشاء الحساب",
+    "restorePassword": "هل نسيت كلمة المرور",
+    "verificationCode": "كود التفعيل",
+    "changePhone": "تغيير رقم الجوال",
+    "changePassword": "تغيير كلمة المرور",
+    "rating": "التقييمات"
+  },
+  "sectionDesc": {
+    "codeForm": "برجاء ادخال كود التفعيل المرسل إليك عبر الجوال",
+    "restorePassword": "لارسال كود تفعيل عبر رساله علي رقم الجوال",
+    "changePhone": "قم بادخال كلمة المرور الخاص بك لتغيير رقم الجوال",
+    "newPhone": "قم بادخال رقم جديد لتغيير رقم الجوال",
+    "complaints": "اذا كان لديك أي شكوي او المقترح لا تتردد في مراسلتا"
+  },
+  "contactForm": {
+    "name": "الأسم",
+    "phone": "رقم الجوال",
+    "subject": "الموضوع",
+    "title": "عنوان الرسالة",
+    "message": "الرسالة"
+  },
+  "addComplaintsForm": {
+    "name": "الأسم",
+    "phone": "رقم الجوال",
+    "type": "نوع الطلب",
+    "complaint": "شكوى",
+    "suggestion": "اقتراح",
+    "title": {
+      "text": "عنوان الشكوى ",
+      "placeholder": "عنوان الشكوى هنا"
+    },
+    "message": {
+      "text": " رسالتك",
+      "placeholder": "يرجى إدخال رسالتك هنا"
+    },
+    "img": "يمكنك ارفاق صور من هنا"
+  },
+  "provider": {
+    "rate": "تقييم",
+    "products": "منتجات التاجر"
+  },
+  "codeForm": {
+    "text": "لم تستلم الكود بعد ؟"
+  },
+  "loginForm": {
+    "login": "تسجيل دخول",
+    "phone": {
+      "text": "رقم الجوال",
+      "placeholder": "أدخل رقم الجوال"
+    },
+    "userName": {
+      "text": "اسم المستخدم",
+      "placeholder": "أدخل اسم المستخدم"
+    },
+    "email": {
+      "text": "البريد الالكتروني",
+      "placeholder": "أدخل البريد الالكتروني"
+    },
+    "password": {
+      "text": "كلمة المرور",
+      "placeholder": "أدخل كلمة المرور"
+    },
+    "forgetPassword": "هل نسيت كلمة المرور ؟",
+    "haveAccount": "او انضم الينا",
+    "createAccount": "قم بإنشاء حساب",
+    "signAddress": "إذا كان لديك حساب ، قم بتسجيل الدخول باستخدام رقم جوالك",
+    "customers": "عملائنا الكرام",
+    "confirm": "تاكيد",
+    "confirm_data": "تاكيد البيانات",
+    "complete_info": "إستكمال البيانات",
+    "save_changes": "حفظ التغييرات",
+    "changePhone": "تغيير رقم الجوال",
+    "otp": "كود التفعيل",
+    "otp_text":"يرجي إدخال كود التفعيل المرسل علي رقم الجوال الحالي",
+    "newPhone":"رقم الجوال الجديد",
+    "back": "رجوع",
+    "otp_text_new":"يرجي إدخال كود التفعيل المرسل علي رقم الجوال الجديد",
+    "delete_account_warning":"تأكيد حذف الحساب",
+    "delete_account_caption":"هل انت متأكد انك تريد حذف حسابك ؟"
+  },
+  "restorePasswordForm": {
+    "phone": {
+      "text": "رقم الجوال",
+      "placeholder": "أدخل رقم الجوال"
+    },
+    "code": {
+      "text": "رقم الكود"
+    },
+    "newPassword": {
+      "text": "كلمة المرور الجديدة",
+      "placeholder": "ادخل كلمة المرور الجديدة"
+    },
+    "confirmNewPassword": {
+      "text": "تأكيد كلمة المرور الجديدة",
+      "placeholder": "ادخل كلمة المرور الجديدة"
+    }
+  },
+  "createAccountForm": {
+    "photo": "الصورة الشخصية",
+    "name": {
+      "text": "إسم المستخدم",
+      "placeholder": "إسم المستخدم"
+    },
+    "phone": {
+      "text": "رقم الجوال",
+      "placeholder": "رقم الجوال"
+    },
+    "email": {
+      "text": "البريد الإلكتروني",
+      "placeholder": "البريد الإلكتروني"
+    },
+    "bankName": {
+      "text": "اسم البنك",
+      "placeholder": "اسم البنك"
+    },
+    "holderName": {
+      "text": "اسم صاحب الحساب",
+      "placeholder": "ادخل اسم صاحب الحساب"
+    },
+    "bankeAccountNumber": {
+      "text": "رقم الحساب",
+      "placeholder": "ادخل رقم الحساب"
+    },
+    "iban": {
+      "text": "رقم الايبان",
+      "placeholder": "ادخل رقم الايبان"
+    },
+    "country": {
+      "placeholder": "الدولة"
+    },
+    "city": {
+      "placeholder": "المدينة"
+    },
+    "password": {
+      "text": "كلمة المرور",
+      "placeholder": "كلمة المرور"
+    },
+    "confirmPassword": {
+      "text": "تأكيد كلمة المرور",
+      "placeholder": "تأكيد كلمة المرور"
+    },
+    "agree": "بالتسجيل فانت توافق علي",
+    "agree2": "الموافقة علي",
+    "terms": "الشروط والأحكام",
+    "haveAccount": "لديك حساب الفعل ؟",
+    "login": "تسجيل الدخول",
+    "changePhone": "تغيير رقم الجوال"
+  },
+  "changePhoneForm": {
+    "currentPassword": {
+      "text": "كلمة المرور الحالية",
+      "placeholder": "أدخل كلمة المرور الحالية"
+    },
+    "newPhone": {
+      "text": "رقم الجوال الجديد",
+      "placeholder": "أدخل رقم الجوال الجديد"
+    }
+  },
+  "filterForm": {
+    "sortBy": "فلترة النتائج",
+    "priceRanking": "السعر",
+    "topRate": "الأعلى تقييما",
+    "discountedProducts": "منتجات ذات خصم",
+    "recentlyAdded": "المضافة حديثا",
+    "highestPrice": "الأعلى سعرا",
+    "lowestPrice": "الأقل سعرا",
+    "filter": "تطبيق",
+    "deleteFilter": "حذف الفترة",
+    "city": "كل المدن",
+    "main_cat": "القسم الرئيسي",
+    "sub_cat": "القسم الفرعي",
+    "brand": "العلامة التجارية",
+    "buy": "الأكثر مبيعاً",
+    "result": "نتيجة"
+  },
+  "payment": {
+    "cash": {
+      "name": "دفع كاش",
+      "desc": "يمكنك الدفع كاش عند استلام الطلب"
+    },
+    "online": {
+      "name": "دفع اونلايين",
+      "desc": "الدفع بالبطاقة الائتمانية"
+    },
+    "wallet": {
+      "name": "المحفظة",
+      "desc": "يمكنك الدفع عن طريق المحفظة"
+    },
+    "mount": {
+      "name": "المبلغ",
+      "desc": "ادخل المبلغ المطلوب شحنه"
+    },
+    "bank": {
+      "name": "التحويل البنكي",
+      "desc": "يمكنك الدفع بالتحويل البنكي"
+    }
+  },
+  "profileSidebar": {
+    "profile": "حسابى",
+    "orders": "طلباتى"
+  },
+  "order": {
+    "tabs": {
+      "purchaseOrders": "طلبات الشراء",
+      "returnOrders": "طلبات الارجاع",
+      "pendingOrders": "جاري التوصيل",
+      "newOrders": "طلبات جديدة",
+      "currentOrders": "طلبات حالية",
+      "finishedOrders": "تم الانتهاء"
+    },
+    "card": {
+      "orderNum": "رقم الطلب",
+      "orderPrice": "سعر الطلب",
+      "orderDate": "تاريخ الطلب",
+      "orderStatus": "حالة الطلب",
+      "currency": "ر.س"
+    }
+  },
+  "orderDetailes": {
+    "steps": {
+      "step1": "طلب جديد",
+      "step2": "طلب حالي",
+      "step3": "جاري التوصيل",
+      "step4": "تم الإنتهاء"
+    },
+    "detailes": "تفاصيل الطلب",
+    "scheduledOrder": "طلب مجدول",
+    "scheduledText": "سيتم تفعيل الطلب يوم",
+    "returnProducts": "المنتجات المراد ارجاعها",
+    "returndetailes1": "تفاصيل الارجاع",
+    "selectAll": "تحديد الكل",
+    "date": "تاريخ التوصيل",
+    "time": "وقت التوصيل",
+    "info": "بيانات الطلب",
+    "sumary": "ملخص الطلب",
+    "address": "العنوان",
+    "coupon": "كوبون الخصم",
+    "code": "كود التوصيل",
+    "delegateRate": "تقييم المندوب لك",
+    "delegateAddress": "موقع العميل",
+    "returndetailes": "بيانات طلب ارجاع المنتجات",
+    "products": "قم بتحديد المنتجات المطلوب ارجاعها",
+    "ordertimeDate": "تاريخ و وقت الطلب",
+    "deliverytimeDate": "تاريخ و وقت التوصيل",
+    "orderAddress": "عنوان الطلب",
+    "payWay": "طريقة الدفع",
+    "paymentInfo": "معومات الدفع",
+    "discountPrice": "قيمة الخصم",
+    "shippingPrice": "قيمة التوصيل",
+    "orderPrice":"قيمة الطلب",
+    "taxPrice": "قيمة الضريبة المضافة",
+    "productsPrice": "قيمة المنتجات",
+    "totalPrice": "الإجمالي",
+    "bankTransfer": "التحويل البنكي",
+    "Cancelled": "تم الغاء الطلب",
+    "cancelledReason": "سبب الغاء الطلب",
+    "rejectReason": "سبب رفض الطلب",
+    "returnReason": "سبب الإرجاع",
+    "photoReturnOrder": "صورة طلب الأرجاع",
+    "reasonReturn": "سبب الأرجاع",
+    "feedback": "ملاحظاتك",
+    "rateOrder": "برجاء ادخال تقييمك علي المنتج",
+    "due": "المستحق",
+    "rateDone": "تم ارسال التقييمات بنجاح",
+    "Delegate": {
+      "data": "بيانات المندوب",
+      "rate": "قام المندوب بتقييمك"
+    },
+    "rate":{
+      "provider": "تقييم مقدم الخدمة",
+      "delegate": "تقييم المندوب",
+      "products": "تقييم المنتجات"
+    },
+    "buttons": {
+      "cancel": "الغاء الطلب",
+      "received": "تم استلام الطلب",
+      "returnProducts": "ارجاع المنتجات",
+      "addRate": "التقييم",
+      "showRate": "عرض التقييم",
+      "sendRate": "ارسال التقييمات",
+      "returnOrder": "طلب الأرجاع",
+      "confirm": "تأكيد ",
+      "confirmReturn": "تأكيد الارجاع",
+      "map": "الموقع",
+      "chat": "محادثة",
+      "Continue": "المتابعة",
+      "img": "ارفاق صورة",
+      "pay": "الدفع"
+    }
+  },
+  "chat":{
+    "name": "اسم المندوب",
+    "message": "رسالتك.."
+  },
+  "complaint": {
+    "card": {
+      "complaintNum": "رقم الشكوى أو المقترح",
+      "status": "الحالة"
+    },
+    "detailes": {
+      "date": "تاريخ الشكوى أو المقترح",
+      "info": "تفاصيل الشكوى أو المقترح",
+      "responding": "الرد علي الشكوى أو المقترح",
+      "images": "صور الشكوي أو المقترح"
+    }
+  },
+  "bank": {
+    "name": "رقم الحساب",
+    "iban": "رقم الايبان"
+  },
+  "formBtns": {
+    "send": "ارسال",
+    "sendLoading": "جارى الارسال",
+    "clear": "حذف الكل",
+    "login": "تسجيل الدخول",
+    "create": "انشاء حساب",
+    "agree": "موافقة",
+    "save": "حفظ",
+    "edit": "حفظ التعديلات",
+    "editBtn": "تعديل",
+    "saveLoading": "جارى الحفظ",
+    "confirm": "تأكيد",
+    "confirmProfile": "تأكيد الهوية",
+    "confirming": "جارى التأكيد",
+    "delteLoading": "جارى الحذف",
+    "changePass": "تغيير كلمة المرور",
+    "changePhone": "تغيير رقم الجوال",
+    "logout": "تسجيل خروج",
+    "delete": "حذف الحساب",
+    "activeCode": "تفعيل الحساب",
+    "receiveCode": "أعد إرسال الكود",
+    "addComplaints": "أضافة شكاوى او مقترح"
+  },
+  "pagesTitle": {
+    "home": "الرئيسية",
+    "orders": "طلباتي",
+    "allCategories": "الأقسام",
+    "products": "منتجاتنا",
+    "about": "من نحن",
+    "contact": "تواصل معنا",
+    "financial": "الحسابات المالية",
+    "privacy": "سياسة الخصوصية",
+    "faqs": "الأسئلة الشائعة",
+    "newlyAdded": "المضاف حديثا",
+    "mostSelling": "الأكثر مبيعا",
+    "terms": "الشروط والاحكام او سياسة الاسترجاع",
+    "suggestions": "الشكاوى والمقترحات",
+    "addComplaints": "أضافة شكاوى او مقترح",
+    "complaintDetailes": "تفاصيل الشكوى او المقترح",
+    "wallet": "المحفظة",
+    "points": "نقاط المكافئات",
+    "favorites": "المفضلة",
+    "done": "تم ارسال طلبك وسيتم مراجعتة من قبل الادارة",
+    "notifications": "الاشعارات",
+    "cart": "السلة",
+    "completeOrder": "اتمام الطلب",
+    "search": "نتائج البحث",
+    "offers": "العروض",
+    "productDetailes": "تفاصيل المنتج",
+    "userAccount": "تعديل بيانات حسابي",
+    "changePhone": "تغيير رقم الجوال",
+    "login": "تسجيل دخول",
+    "createAccount": "تسجيل جديد",
+    "code": "كود التحقق من رقمك",
+    "forgetPass": "استعادة كلمة المرور",
+    "purchaseOrders": "طلبات الشراء",
+    "returnOrders": "طلبات الأرجاع",
+    "orderDetailes": "تفاصيل الطلب",
+    "retUrnOrderDetailes": "تفاصيل طلب الأرجاع",
+    "returnOrder": "عمل طلب الأرجاع",
+    "rateOrder": "تقييم الطلب",
+    "complete_order": "استكمال الطلب",
+    "change_location": "تغيير العنوان"
+  },
+  "noData": {
+    "banners": "لا يوجد بنرات اعلانية",
+    "services": "لا يوجد خدمات حاليا",
+    "products": "لا يوجد منتجات حاليا",
+    "advantages": "لا يوجد مزايا حاليا",
+    "offers": "لا يوجد عروض حاليا",
+    "comments": "لا يوجد اراء حاليا",
+    "search": "لا يوجد نتائج للبحث",
+    "complaint": "لا يوجد شكاوى أو مقترحات",
+    "categories": "لا يوجد أقسام حاليا",
+    "subCategories": "لا يوجد حاليا أقسام فرعيه لهذا القسم",
+    "categoryProducts": "لا يوجد حاليا منتجات لهذا القسم الفرعي",
+    "faqs": "لا يوجد أسئلة متكررة حاليا",
+    "terms": "لا يوجد الشروط والأحكام حاليا",
+    "notifications": "لا يوجد اشعارات حاليا",
+    "newOrders": "لا يوجد طلبات جديدة",
+    "waitingOrders": "لا يوجد طلبات قيد الانتظار",
+    "onWayOrders": "لا يوجد طلبات جارى التوصيل",
+    "currentOrders": "لا يوجد طلبات حالية",
+    "finishedOrders": "لا يوجد طلبات منتهية",
+    "cancelledOrders": "لا يوجد طلبات ملغيه",
+    "returnedOrders": "لا يوجد طلبات مرتجعة",
+    "scheduledOrders":"لا يوجد طلبات مجدولة",
+    "imgs": "لا يوجد صور حاليا",
+    "cart": "السلة فارغة",
+    "orderProduct": "المنتجات المطلوبة لم تعد متوفره",
+    "productRate": "لا يوجد تقييمات لهذا المنتج",
+    "emptyCart": "السلة فارغة"
+  },
+  "wallet": {
+    "currentCredit": "رصيدك الحالى",
+    "currency": "ريال سعودى",
+    "withdrawBtn": "سحب رصيد",
+    "addBtn": "شحن المحفظه"
+  },
+  "points": {
+    "title": "نقاط الولاء",
+    "point": "نقطة",
+    "text": "نقطة يتم تحويلها الي",
+    "all": "كل",
+    "convertBtn": "تحويل نقاط الولاء الي رصيد"
+  },
+  "validation": {
+    "image": "الصورة مطلوبة",
+    "name": "من فضلك أدخل الاسم",
+    "phone": "من فضلك أدخل رقم الهاتف",
+    "email": "من فضلك أدخل Email صحيح",
+    "password": "من فضلك أدخل كلمة المرور",
+    "confirmPassword": "كلمة المرور غير متطابقة",
+    "search": "كلمة البحث مطلوبة",
+    "newPassword": "من فضلك أدخل كلمة المرور الجديدة",
+    "conditions": "يجب الموافقة على الشروط والأحكام",
+    "code": "من فضلك أدخل كود التفعيل",
+    "title": "من فضلك أدخل عنوان الرسالة ",
+    "content": "من فضلك أدخل الرسالة ",
+    "requiresAuth": "يرجى تسجيل الدخول أولا ",
+    "copy": "تم نسخ الرابط بنجاح",
+    "retrieval_reason": "سبب الارجاع مطلوب",
+    "returnImg": "صور الارجاع مطلوبة",
+    "products": "قم بتحديد المنتجات المطلوب ارجاعها",
+    "addToCart": "قم بتحديد السمه أولا"
+  },
+  "validate_msg": {
+    "phone": "رقم الجوال مطلوب",
+    "phone_wrong": "رقم الجوال غير صحيح",
+    "user_name": "الإسم مطلوب",
+    "name": "الإسم مطلوب",
+    "email": "البريد الإلكتروني مطلوب",
+    "email_wrong": "البريد الإلكتروني غير صحيح",
+    "text": "الرسالة مطلوبه",
+    "uncomplete": "من فضلك اكمل الحقول",
+    "select_city": "اختر المدينة",
+    "select_category": "اختر القسم",
+    "select_subcategory": "اختر تصنيف فرعي",
+    "select_brand": "اختر الماركة",
+    "select_product_type": "اختر نوع المنتج",
+    "select_product_image": "اختر صورة المنتج",
+    "select_color_image": "اختر صورة اللون",
+    "name_ar": "الاسم بالعربي مطلوب",
+    "name_en": "الاسم بالانجليزي مطلوب",
+    "price": "السعر بالانجليزي مطلوب",
+    "description_ar": "الوصف بالعربي مطلوب",
+    "description_en": "الوصف بالانجليزي مطلوب",
+    "logo": "اللوجو مطلوب",
+    "files": "الملفات مطلوبه",
+    "account_number": "رقم الحساب البنكي مطلوب",
+    "password": "كلمة المرور مطلوبه",
+    "password_confirmation": "يرجي تأكيد كلمة المرور",
+    "password_wrong": "كلمة المرور اقل من 6 خانات ",
+    "password_confirmation_wrong": "كلمة المرور غير مطابقه ",
+    "type_feedback": "نوع مقدم الخدمة مطلوب",
+    "service_feedback": "الخدمة مطلوبه",
+    "ProviderType": "اختر نوع مقدم الخدمة",
+    "services": "اختر الخدمة",
+    "image": "الصوره الشخصيه مطلوبه",
+    "description": "الوصف مطلوب",
+    "time": "الوقت مطلوب",
+    "date": "التاريخ مطلوب",
+    "images": "الصور مطلوبه",
+    "address": "العنوان مطلوب",
+    "select_messag_type": "يرجي تحديد موضوع الرسالة",
+    "emptyFilterMessage": "لا توجد نتائج",
+    "complaint": "تفاصيل الشكوي مطلوب",
+    "is_terms": "يرجي الموافقة علي الشروط والاحكام",
+    "subject": "عنوان الشكوى مطلوب",
+    "message": "الرسالة مطلوبه",
+    "old_password": "كلمة المرور الحالية مطلوبه",
+    "success_update": "تم التعديل بنجاح",
+    "confirm": "تاكيد",
+    "coupon_required": "الكوبون مطلوب",
+    "login_required": "يرجي تسجيل الدخول",
+    "select_location_required": "يرجي تحديد الموقع",
+    "banke_account_name": "اسم حساب البنك مطلوب",
+    "banke_account_number": "رقم حساب البنك مطلوب",
+    "iban": "رقم الايبان مطلوب",
+    "bank_name": "اسم البنك مطلوب",
+    "update_profile_success": "تم تحديث الملف الشخصي بنجاح",
+    "name_address": "اسم العنوان مطلوب"
+  },
+  "cart": {
+    "products": "المنتجات",
+    "remove_all": "حذف الكل",
+    "update_cart": "تحديث الكمية",
+    "remove_from_cart": "الإزالة من السلة",
+    "checkout": "استكمال الطلب",
+    "location_information": "بيانات التوصيل",
+    "normal_order": "طلب عادي",
+    "Scheduled_order": "مجدول",
+    "orderType": "نوع الطلب",
+    "payment_method": "طريقة الدفع",
+    "change": "تغير",
+    "location":"العنوان",
+    "coupon": "كوبون خصم",
+    "activate": "تفعيل",
+    "confirm_update": "تاكيد العنوان",
+    "order_summary": "ملخص الطلب",
+    "order_date": "تاريخ الطلب",
+    "order_date_required": "يرجي اختيار تاريخ و وقت الطلب",
+    "products_price": "قيمة المنتجات",
+    "shipping_price": "قيمة التوصيل",
+    "vat_amount": "قيمة الضريبة المضافة",
+    "total_price": "الإجمالي",
+    "place_order": "تاكيد الطلب",
+    "follow_order": "متابعة الطلب",
+    "success_send": "تم ارسال الطلب بنجاح",
+    "payment":{
+      "online": "دفع اونلاين",
+      "cash": "دفع كاش",
+      "wallet": "دفع بالمحفظه"
+    },
+    "table": {
+      "product": "المنتج",
+      "price": "السعر",
+      "amount": "الكمية",
+      "totalPrice": "السعر الآجمالي"
+    },
+    "sidebar": {
+      "complete": "استكمال الطلب",
+      "discountLable": "هل لديك كوبون ؟",
+      "placeholder": "ادخل كود الخصم او كود المسوق",
+      "orderPrice": "قيمة الطلب",
+      "extraPrice": "قيمة المضافة",
+      "discountPrice": "قيمة الخصم",
+      "drivePrice": "قيمة التوصيل",
+      "total": "المجموع الكلي",
+      "btn": "تأكيد الشراء"
+    },
+    "form": {
+      "city": "المدينة",
+      "location": "موقع التوصيل",
+      "date": "تاريخ التوصيل",
+      "time": "وقت التوصيل",
+      "feedback": "ملاحظاتك",
+      "bank": "اسم البنك",
+      "bankTransfer": "التحويل البنكي",
+      "AddRecipient": "أضافة تفاصيل مستلم اخر",
+      "userName": "اسم المستخدم",
+      "phone": "رقم الجوال"
+    },
+    "choose": "قم باختيار طريقة دفع الطلب",
+    "chooseWay": "طريقة التوصيل"
+  }
+}

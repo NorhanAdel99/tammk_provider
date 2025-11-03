@@ -1,0 +1,774 @@
+{
+  "nav": {
+    "home": "Home",
+    "orders": "My Orders",
+    "regularOrders": "orders",
+    "scheduledOrders": "scheduled orders",
+    "favorites": " Favorites",
+    "wallet": "Wallet",
+    "points": "Rewards points",
+    "about": "About Murooj",
+    "contact": "Contact Us",
+    "search": "Search for a product...",
+    "lang": "English",
+    "loginBtn": "Login / New",
+    "cart": "My Cart",
+    "currency": "RS",
+    "notifications": "Notifications",
+    "search_no_results": "No results",
+    "profile": {
+      "profile": "Profile",
+      "settings": "Profile settings",
+      "delete_account": "Delete Account",
+      "financial": "Financial Accounts",
+      "complaints": "Complaints And Suggestions",
+      "wallet": "Wallet",
+      "my_addresses": "My addresses",
+      "about": "About Us",
+      "notifications_active": "Activate notifications",
+      "privacy": "Privacy Policy",
+      "terms_policy": "Terms and policy of use",
+      "faq": "Faq",
+      "terms": "Terms, Conditions",
+      "rate": "Rate Us",
+      "delegate_register": "Become a Delegate",
+      "provider_register": "Become a Provider",
+      "faqs": "Faqs",
+      "logout": "Logout"
+    },
+    "shipping": {
+      "text": "free shipping",
+      "text2": "For orders with a value",
+      "text3": "Riyal or more"
+    }
+  },
+  "country": {
+    "country": "Saudi Arabia",
+    "city": "Riyadh"
+  },
+  "moreBtn": {
+    "more": "Show More",
+    "all": "Show All",
+    "detailes": "View details"
+  },
+  "modals": {
+    "search": {
+      "header": "Search",
+      "placeholder": "Search for what you want.."
+    },
+    "reason": {
+      "header": "What is the reason for canceling the order?",
+      "confirmBtn": "Confirm",
+      "btn": "Back off"
+    },
+    "rate": {
+      "header": "Rate the store",
+      "placeholder": "Please enter your rating on the store",
+      "btn": "Send Rate"
+    },
+    "country": {
+      "header": "Country",
+      "btn": "Select Country"
+    },
+    "city": {
+      "header": "City",
+      "btn": "Select City",
+      "noData": "no cities in this country",
+      "return": "Back to countries"
+    },
+    "location": {
+      "header": "My Location",
+      "btn": "Save Location"
+    },
+    "address": {
+      "header": "Delivery Address",
+      "btn": "Determine location"
+    },
+    "return": {
+      "header": "Your return request has been sent successfully",
+      "desc": "You can follow the order or go to the main page",
+      "btn": " Home",
+      "Continue": " Continue"
+    },
+    "new_address": "Add new address",
+    "add_new_address": "Add new address",
+    "confirm_add": "Confirm address",
+    "address_name": "Address name",
+    "enter_address_name": "Enter address name",
+    "done": {
+      "header": "Balance withdrawal request",
+      "text": "Your Message Has Been Successfully Sent",
+      "cancelDone": "Order canceled successfully",
+      "returnDone": "Your return request has been sent successfully",
+      "rateDone": "Your rating has been successfully sent",
+      "addDone": "The product has been successfully added to the cart",
+      "changePhone": "Phone changed successfully",
+      "changePass": "The password has been changed successfully",
+      "orderDone": "The Order was successfully completed",
+      "btn": "Home Page",
+      "orderBtn": "Complete the order",
+      "followBtn": "follow order",
+      "scrollBtn": "Continue browsing"
+    },
+    "deleteAccount": {
+      "header": "Delete Account",
+      "text": "Are you sure you confirmed the account deletion?",
+      "returnBtn": "Back off",
+      "deleteBtn": "Confirm deletion"
+    },
+    "bankAccount": {
+      "header": "Bank account data",
+      "text": "Please fill in the following data to withdraw the balance",
+      "form": {
+        "name": "Account Holder's Name",
+        "bankName": "Bank name",
+        "accountNum": "Bank account number",
+        "ibanNum": "Iban Number",
+        "amount": "Amount"
+      },
+      "btn": "send request"
+    },
+    "chargeModal": {
+      "header": "Recharge balance",
+      "text": "Please enter the amount to top up the balance"
+    },
+    "rateModal": {
+      "header": "Previous Reviews",
+      "text": "Review from",
+      "value": "Rate",
+      "btn": "Back"
+    }
+  },
+  "products": {
+    "more": " Show More",
+    "addToCart": "Add To Cart",
+    "addedToCart": "Added to cart successfully",
+    "removedFromCart": "Deleted From cart successfully",
+    "increasedQuantity": "Quantity has been increased successfully",
+    "decreasedQuantity": "Quantity has been decreased successfully",
+    "addToFav": "Add to favorites",
+    "removeToFav": "Remove from favorites",
+    "amount": "Quantity",
+    "color": "Color",
+    "size": "Size",
+    "share": "Share",
+    "dailyValue": "Daily Value",
+    "desc": "Description",
+    "available": "Available in store",
+    "calories": "Calories",
+    "weight": "product weight",
+    "brand": "Brand Name",
+    "unit": "gm",
+    "currency": "RS",
+    "reviews": "Reviews",
+    "description": "Description",
+    "ChooseVariant": "Choose variant",
+    "quantity": "Quantity",
+    "related_products": "Related products",
+    "added_to_cart": "Added to cart successfully",
+    "added_to_cart_caption": "You can follow the order or go to the main page",
+    "Continue_shopping": "Continue shopping",
+    "max_quantity": "Maximum quantity reached"
+  },
+  "subscribeMail": {
+    "header": "Subscribe To The Mailing List",
+    "contactItems": {
+      "location": "Location",
+      "phone": "Phone",
+      "mail": "E-mail",
+      "address": "Saudi Arabia"
+    }
+  },
+  "footer": {
+    "storeName": "Mourouj Store",
+    "quickLinks": "Quick Links",
+    "helpCenter": "The most common Categories",
+    "contactInfo": " Contact Info",
+    "download": "Download App",
+    "home": "Home",
+    "cart": "Cart",
+    "orders": "My Orders",
+    "fav": "Favorite",
+    "faqs": "Faqs",
+    "terms": "Terms and Conditions",
+    "contact": "Contact Us",
+    "suggestions": "Complaints and suggestions",
+    "joinUs": "Join Us",
+    "joinText": "Enter your email address below to subscribe to our newsletter",
+    "joinPlaceholder": "Please Enter Your E-mail",
+    "followUs": "Follow Us",
+    "rightsReserved": "All Rights Reserved - Murooj ",
+    "designedBy": "Designed By",
+    "aait": " aait"
+  },
+  "sectionHeader": {
+    "advantages": "Advantages Of Mourouj Store",
+    "opinions": "Our Customers' Opinions",
+    "partners": "Success Partners"
+  },
+  "sectionTitle": {
+    "categories": "Categories",
+    "latestAdded": " Latest Added",
+    "faqs": "Faqs",
+    "terms": "Terms and Conditions",
+    "suggestions": "Complaints and suggestions",
+    "formatRequest": "Format Request",
+    "notifications": "Notifications",
+    "login": "Login",
+    "createAccount": "Create Account",
+    "restorePassword": "Did you forget your password?",
+    "verificationCode": "Verification Code",
+    "changePhone": "Change Phone",
+    "changePassword": "Change Password",
+    "rating": " Rating"
+  },
+  "sectionDesc": {
+    "codeForm": "Please enter the activation code sent to you via mobile phone",
+    "restorePassword": "Sending an activation code via message to your mobile number",
+    "changePhone": "Enter your password to change the mobile number",
+    "newPhone": "Enter new mobile number",
+    "complaints": "If you have any complaint or suggestion, do not hesitate to write to us"
+  },
+  "contactForm": {
+    "name": "Name",
+    "phone": "Phone",
+    "subject": "Subject",
+    "title": "Message Title",
+    "message": "Message"
+  },
+  "addComplaintsForm": {
+    "name": "Name",
+    "phone": "Phone",
+    "type": "request type",
+    "complaint": "complaint",
+    "suggestion": "suggestion",
+    "title": {
+      "text": " Title of complaint",
+      "placeholder": "Title of complaint"
+    },
+    "message": {
+      "text": "  Message",
+      "placeholder": "Please enter your message"
+    },
+    "img": "Attach photos"
+  },
+  "provider": {
+    "rate": " Rate",
+    "products": "provider Products"
+  },
+  "codeForm": {
+    "text": "Didn't receive the code yet ?"
+  },
+  "loginForm": {
+    "login": "Login",
+    "phone": {
+      "text": "Phone Number",
+      "placeholder": "Enter Phone Number"
+    },
+    "userName": {
+      "text": "User Name",
+      "placeholder": "Enter User Name"
+    },
+    "email": {
+      "text": "Email",
+      "placeholder": "Enter Email"
+    },
+    "password": {
+      "text": "Password",
+      "placeholder": "Enter Password"
+    },
+    "forgetPassword": "Forgot your password ?",
+    "haveAccount": "Or Join Us",
+    "createAccount": "Create Account",
+    "signAddress": "If you have an account, log in using your mobile number.",
+    "customers": "Dear Customers",
+    "confirm": "Confirm",
+    "confirm_data": "Confirm data",
+    "complete_info": "Complete information",
+    "save_changes": "Save changes",
+    "changePhone": "Change Phone",
+    "otp": "Activation code",
+    "otp_text":"Please enter the activation code sent to you via mobile phone",
+    "newPhone":"New phone number",
+    "back": "Back",
+    "otp_text_new":"Please enter the activation code sent to your new mobile number",
+    "delete_account_warning":"Delete Account",
+    "delete_account_caption":"Are you sure you want to delete your account ?"
+  },
+  "restorePasswordForm": {
+    "phone": {
+      "text": "Phone Number",
+      "placeholder": "Enter Phone Number"
+    },
+    "code": {
+      "text": "Code Number"
+    },
+    "newPassword": {
+      "text": "New Password",
+      "placeholder": "Enter New Password"
+    },
+    "confirmNewPassword": {
+      "text": "Confirm New Password",
+      "placeholder": "Enter New Password"
+    }
+  },
+  "createAccountForm": {
+    "photo": "Personal photo",
+    "name": {
+      "text": "User Name",
+      "placeholder": "Enter User Name"
+    },
+    "phone": {
+      "text": "Phone Number",
+      "placeholder": "Enter Phone Number"
+    },
+    "email": {
+      "text": "Email",
+      "placeholder": "Enter Email"
+    },
+    "bankName": {
+      "text": "Bank Name",
+      "placeholder": "Enter Bank Name"
+    },
+    "holderName": {
+      "text": "Account Holder's Name",
+      "placeholder": "Enter Account Holder's Name"
+    },
+    "bankeAccountNumber": {
+      "text": "Bank Account Number",
+      "placeholder": "Enter Bank Account Number"
+    },
+    "iban": {
+      "text": "Iban Number",
+      "placeholder": "Enter Iban Number"
+    },
+    "country": {
+      "placeholder": "Choose Country"
+    },
+    "city": {
+      "placeholder": "Choose City"
+    },
+    "password": {
+      "text": "Password",
+      "placeholder": "Enter password"
+    },
+    "confirmPassword": {
+      "placeholder": "Confirm Password"
+    },
+    "agree": "By registering you agree to",
+    "agree2": "Approval To",
+    "terms": "Terms and Conditions",
+    "haveAccount": "Have an account ? ",
+    "login": "Login",
+    "changePhone": "Change Phone"
+  },
+  "changePhoneForm": {
+    "currentPassword": {
+      "text": "Current Password",
+      "placeholder": "Enter Current Password"
+    },
+    "newPhone": {
+      "text": "New Phone",
+      "placeholder": "Enter New Phone"
+    }
+  },
+  "filterForm": {
+    "sortBy": "Filter Results",
+    "priceRanking": "price",
+    "topRate": "top Rate",
+    "discountedProducts": "discounted Products",
+    "recentlyAdded": "recently Added",
+    "highestPrice": "highest Price",
+    "lowestPrice": "lowest Price",
+    "filter": "Filter",
+    "deleteFilter": "delete Filter",
+    "city": "All Cities",
+    "main_cat": "Main Category",
+    "sub_cat": "Sub Category",
+    "brand": "Brand",
+    "buy": "Most Purchased",
+    "result": "result"
+  },
+  "payment": {
+    "cash": {
+      "name": "Cash payment",
+      "desc": "You can pay in cash upon receiving the order"
+    },
+    "online": {
+      "name": "Online payment",
+      "desc": "Payment by credit card"
+    },
+    "wallet": {
+      "name": "Wallet",
+      "desc": "You can pay via wallet"
+    },
+    "mount": {
+      "name": "Amount payment",
+      "desc": "You can pay via amount"
+    },
+    "bank": {
+      "name": "Bank transfer",
+      "desc": "You can pay with bank transfer"
+    }
+  },
+  "profileSidebar": {
+    "profile": "My Account",
+    "orders": "My Orders",
+    "newOrders": "New Orders",
+    "currentOrders": "Current Orders",
+    "oldOrders": "Finished Orders"
+  },
+  "order": {
+    "tabs": {
+      "purchaseOrders": "Purchase Orders",
+      "returnOrders": "Returns Orders",
+      "pendingOrders": "Delivery Orders",
+      "newOrders": "New Orders",
+      "currentOrders": "Current Orders",
+      "finishedOrders": "Finished Orders"
+    },
+    "card": {
+      "orderNum": "Order Number",
+      "orderPrice": "Price",
+      "orderDate": "Order Date",
+      "orderStatus": "Status",
+      "currency": "RS"
+    }
+  },
+  "orderDetailes": {
+    "steps": {
+      "step1": "New Order",
+      "step2": " Current Order",
+      "step3": " Delivery is in progress",
+      "step4": "finished"
+    },
+    "detailes": "Order Detailes",
+    "scheduledOrder": "Scheduled Order",
+    "scheduledText": "The request will be activated on the day",
+    "returnProducts": "Products to be returned",
+    "returndetailes1": " Return Detailes",
+    "selectAll": "Select All",
+    "date": "Delivery date",
+    "time": "Delivery time",
+    "info": " Order Information",
+    "sumary": " Order Summary",
+    "address": "Address",
+    "coupon": "Discount coupon",
+    "code": "Delivery code",
+    "delegateRate": "The representative's rating of you",
+    "delegateAddress": "Client Address",
+    "returndetailes": "Data for requesting return of products",
+    "products": "Select the products to be returned",
+    "ordertimeDate": "Date and time of Order",
+    "deliverytimeDate": "Date and time of delivery",
+    "orderAddress": "Order Address",
+    "payWay": "Payment way",
+    "paymentInfo": "Payment Info",
+    "discountPrice": "Discount Price",
+    "shippingPrice": "Delivery cost",
+    "orderPrice": "Order Price",
+    "taxPrice": "Added tax value",
+    "productsPrice": "products Price",
+    "totalPrice": "Total Price",
+    "bankTransfer": "bank Transfer",
+    "Cancelled": "The order has been cancelled",
+    "cancelledReason": "Reason for cancellation of order",
+    "returnReason": "Reason for return",
+    "rejectReason": "Reason for rejecting the request",
+    "photoReturnOrder": "Photo of return request",
+    "reasonReturn": "Reason for return",
+    "feedback": "Your feedback",
+    "rateOrder": "Please enter your review of the product",
+    "due": "Due",
+    "rateDone": "Your rating has been successfully send",
+    "Delegate": {
+      "data": "Delegate data",
+      "rate": "The representative evaluated you"
+    },
+    "rate": {
+      "provider": "Rating Provider",
+      "delegate": "Rating Delegate",
+      "products": "Rating Products"
+    },
+    "buttons": {
+      "cancel": "Cancel order",
+      "received": "Order has been received",
+      "returnProducts": "Return products",
+      "addRate": "Rate",
+      "showRate": "Show Ratings",
+      "sendRate": "Send Rating",
+      "returnOrder": "Return Order",
+      "confirm": "Confirm",
+      "confirmReturn": "Confirm Return",
+      "map": "Location",
+      "chat": "Chat",
+      "Continue": " Continue",
+      "img": "Upload image",
+      "pay": "Pay"
+    }
+  },
+  "chat": {
+    "name": "Representative's Name",
+    "message": "Your message..."
+  },
+  "complaint": {
+    "card": {
+      "complaintNum": "complaint or suggestion number",
+      "status": "Status"
+    },
+    "detailes": {
+      "date": "Date of the complaint or suggestion",
+      "info": "Details of the complaint or suggestion",
+      "responding": "Responding to the complaint or suggestion",
+      "images": "Photos of the complaint or suggestion"
+    }
+  },
+  "bank": {
+    "name": "Account Number",
+    "iban": "Iban Number"
+  },
+  "formBtns": {
+    "send": "Send",
+    "sendLoading": "Sending",
+    "clear": "Clear All",
+    "login": "Login",
+    "create": "Create Account",
+    "agree": "Agree",
+    "save": "Save",
+    "edit": "Save Edits",
+    "editBtn": "Edit",
+    "saveLoading": "Saving",
+    "confirm": "Confirm",
+    "confirmProfile": "Confirm identity",
+    "confirming": "Confirming",
+    "delteLoading": "Deleting",
+    "changePass": "change Password",
+    "changePhone": "change Phone",
+    "logout": "Logout",
+    "delete": "Delete Account",
+    "activeCode": "Account activation",
+    "receiveCode": "Resend The Code",
+    "addComplaints": "Add complaints or suggestions"
+  },
+  "pagesTitle": {
+    "home": "Home",
+    "orders": "My Orders",
+    "allCategories": "Categories",
+    "products": "Products",
+    "about": "Who Us",
+    "contact": "Contact Us",
+    "financial": "Financial Accounts",
+    "privacy": "Privacy Policy",
+    "faqs": "Faqs",
+    "newlyAdded": "Newly Added",
+    "mostSelling": "Most Selling",
+    "terms": "Terms and Conditions or Return Policy",
+    "suggestions": "Complaints and Suggestions",
+    "addComplaints": "Add complaints or suggestions",
+    "complaintDetailes": "Details of the complaint or suggestion",
+    "favorites": "Favorites",
+    "wallet": "Wallet",
+    "points": "Rewards points",
+    "done": "Your Request Has Been Sent",
+    "notifications": "Notifications",
+    "cart": "Cart",
+    "completeOrder": "Complete the order",
+    "search": "search results",
+    "offers": "Offers",
+    "productDetailes": "product Detailes",
+    "userAccount": "Edit Account",
+    "login": "Login",
+    "createAccount": "Create Account",
+    "changePhone": "Change Phone",
+    "code": "Verification Code",
+    "forgetPass": "Restore Password",
+    "purchaseOrders": "Purchase Orders",
+    "returnOrders": "Returns Orders",
+    "orderDetailes": "Order Detailes",
+    "retUrnOrderDetailes": "retrieval Order Detailes",
+    "returnOrder": "Return Order",
+    "rateOrder": "Order rating",
+    "complete_order": "Order completion",
+    "change_location": "Change Location"
+  },
+  "noData": {
+    "banners": " Not Found Banners",
+    "services": "Not Found Services",
+    "products": "Not Found Products",
+    "advantages": "Not Found advantages",
+    "offers": "Not Found offers",
+    "comments": "Not Found Rates",
+    "search": "Not Found search results",
+    "complaint": "Not Found complaint",
+    "categories": "Not Found categories",
+    "subCategories": "Not Found subcategories of this category",
+    "categoryProducts": "Not Found products in this sub category",
+    "faqs": "Not Found Faqs",
+    "terms": "Not Found Trems",
+    "notifications": "Not Found Notifications",
+    "newOrders": "Not Found New Orders",
+    "waitingOrders": "Not Found Waiting Orders",
+    "onWayOrders": "No orders are being delivered",
+    "currentOrders": "Not Found Current Orders",
+    "finishedOrders": "Not Found Finished Orders",
+    "cancelledOrders": "Not Found cancelled Orders",
+    "returnedOrders": "Not Found Returned Orders",
+    "scheduledOrders": "Not Found Scheduled Orders",
+    "imgs": "Not Found Images",
+    "cart": "Cart is empty",
+    "orderProduct": "The products you requested are no longer available",
+    "productRate": "No reviews for this product",
+    "emptyCart": "Cart is empty"
+  },
+  "wallet": {
+    "currentCredit": "Your Current Credit",
+    "currency": "SR",
+    "withdrawBtn": "Withdraw A Balance",
+    "addBtn": "Wallet charging"
+  },
+  "points": {
+    "title": "Loyalty Points",
+    "point": "Point",
+    "text": "Point is converted to",
+    "all": "every",
+    "convertBtn": "Convert loyalty points into credit"
+  },
+  "validation": {
+    "image": "Image required",
+    "name": "Name Is required",
+    "phone": "Please enter phone number",
+    "email": "Please enter a valid Email",
+    "password": "Please enter your password",
+    "confirmPassword": "The password does not match",
+    "search": "Search word is required",
+    "newPassword": "Please enter your new password",
+    "conditions": "You must agree to the terms and conditions",
+    "code": "Please enter activation code",
+    "title": "Please enter Message Title",
+    "content": "Please enter Message",
+    "requiresAuth": "Please sign in first",
+    "copy": "The link was copied successfully",
+    "retrieval_reason": "Return reason is required",
+    "returnImg": "Return photos are required",
+    "products": "Select the products to be returned",
+    "addToCart": "Select the variant first"
+  },
+  "validate_msg": {
+    "phone": "Mobile number is required",
+    "phone_wrong": "Mobile number incorrect",
+    "user_name": "Name is required",
+    "name": "Name is required",
+    "email": "Email required",
+    "email_wrong": "Email is incorrect",
+    "text": "Message required",
+    "uncomplete": "Please complete the fields",
+    "select_city": "City is required",
+    "select_category": "Category is required",
+    "select_subcategory": "Sub category is required",
+    "select_brand": "Brand is required",
+    "select_product_type": "Product type is required",
+    "select_product_image": "Product image is required",
+    "select_color_image": "Color image is required",
+    "name_ar": "Name in arabic is required",
+    "name_en": "Name in english is required",
+    "price": "Price is required",
+    "description_ar": "Description in arabic is required",
+    "description_en": "Description in english is required",
+    "logo": "Logo required",
+    "files": "Files Required",
+    "account_number": "Bank account number is required",
+    "password": "Password is required",
+    "password_confirmation": "Please confirm your password",
+    "password_wrong": "Password less than 6 characters",
+    "password_confirmation_wrong": "Passwords not match",
+    "type_feedback": "Service provider type required",
+    "service_feedback": "Service required",
+    "ProviderType": "Choose provider type",
+    "services": "Choose service",
+    "image": "Image is required",
+    "description": "Description is required",
+    "time": "Time is required",
+    "date": "Date is required",
+    "images": "Images required",
+    "address": "Address required",
+    "select_messag_type": "Please select message type",
+    "emptyFilterMessage": "No results found",
+    "complaint": "Complaint details required",
+    "is_terms": "Please accept the terms and conditions",
+    "subject": "Subject is required",
+    "message": "Message is required",
+    "old_password": "Old password is required",
+    "coupon_required": "Please enter coupon code",
+    "login_required": "Please login first",
+    "select_location_required": "Please select location",
+    "banke_account_name": "bank account name is required",
+    "banke_account_number": "bank account number is required",
+    "iban": "iban number is required",
+    "bank_name": "bank name is required",
+    "update_profile_success":"Update profile success",
+    "name_address": "Address name is required"
+  },
+  "cart": {
+    "products": "products",
+    "remove_all": "Remove all",
+    "update_cart": "Update cart",
+    "remove_from_cart": "Remove from cart",
+    "location_information": "Delivery information",
+    "normal_order": "Normal order",
+    "Scheduled_order": "Scheduled",
+    "orderType": "Order type",
+    "checkout": "Checkout",
+    "payment_method": "Payment method",
+    "change": "Change",
+    "location": "Location",
+    "coupon": "Coupon",
+    "activated": "Activated",
+    "confirm_update": "Confirm location",
+    "order_summary": "Order summary",
+    "order_date": "Order Date",
+    "order_date_required": "Please select order date and time",
+    "products_price": "Product price",
+    "shipping_price": "Delivery cost",
+    "vat_amount": "Added tax value",
+    "total_price": "Total price",
+    "place_order": "Place order",
+    "follow_order": "Follow order",
+    "success_send": "Order sent successfully",
+    "payment": {
+      "online": "Online",
+      "cash": "Cash",
+      "wallet": "Wallet"
+    },
+    "table": {
+      "product": "product",
+      "price": "price",
+      "amount": "Quantity",
+      "totalPrice": "Total price"
+    },
+    "sidebar": {
+      "complete": "Complete order",
+      "discountLable": "Do you have coupon ?",
+      "placeholder": "Enter the discount code",
+      "orderPrice": "Order value",
+      "extraPrice": "Added value",
+      "discountPrice": "discount value",
+      "drivePrice": "Delivery cost",
+      "total": "total summation",
+      "btn": "Confirm purchase"
+    },
+    "form": {
+      "city": "City",
+      "location": "Delivery location",
+      "date": "Delivery Date",
+      "time": "Delivery Time",
+      "feedback": "Your feedback",
+      "bank": "bank Name",
+      "bankTransfer": "Bank transfer",
+      "AddRecipient": "Add another recipient's details",
+      "userName": "User Name",
+      "phone": "Phone"
+    },
+    "choose": "Choose the order payment method",
+    "chooseWay": "Delivery way"
+  }
+}

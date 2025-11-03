@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 30 30">
+  <g id="delete_account" data-name="delete account" transform="translate(-312 -445.116)">
+    <g id="delete_account-2" data-name="delete_account" transform="translate(0 -429.884)">
+      <g id="Ellipse_7283" data-name="Ellipse 7283" transform="translate(312 875)" fill="#ec2f2f" stroke="#ec2f2f" stroke-width="1">
+        <circle cx="15" cy="15" r="15" stroke="none"/>
+        <circle cx="15" cy="15" r="14.5" fill="none"/>
+      </g>
+    </g>
+    <g id="Layer_17" data-name="Layer 17" transform="translate(318 452)">
+      <path id="Path_81016" data-name="Path 81016" d="M13.769,18.615H6.385A1.385,1.385,0,0,1,5,17.231V8.462a.462.462,0,0,1,.923,0v8.769a.462.462,0,0,0,.462.462h7.385a.462.462,0,0,0,.462-.462V8.462a.462.462,0,0,1,.923,0v8.769a1.385,1.385,0,0,1-1.385,1.385Z" transform="translate(-1.077 -3.769)" fill="#fff"/>
+      <path id="Path_81017" data-name="Path 81017" d="M14.538,5.923H3.462a.462.462,0,0,1,0-.923H14.538a.462.462,0,1,1,0,.923Z" transform="translate(0 -2.154)" fill="#fff"/>
+      <path id="Path_81018" data-name="Path 81018" d="M15.154,3.769a.462.462,0,0,1-.462-.462V1.923H11.923V3.308a.462.462,0,1,1-.923,0V1.462A.462.462,0,0,1,11.462,1h3.692a.462.462,0,0,1,.462.462V3.308A.462.462,0,0,1,15.154,3.769Z" transform="translate(-4.308)" fill="#fff"/>
+      <path id="Path_81019" data-name="Path 81019" d="M15.462,17.385A.462.462,0,0,1,15,16.923V10.462a.462.462,0,1,1,.923,0v6.462A.462.462,0,0,1,15.462,17.385Z" transform="translate(-6.462 -4.846)" fill="#fff"/>
+      <path id="Path_81020" data-name="Path 81020" d="M20.462,17.538A.462.462,0,0,1,20,17.077V12.462a.462.462,0,1,1,.923,0v4.615A.462.462,0,0,1,20.462,17.538Z" transform="translate(-9.154 -5.923)" fill="#fff"/>
+      <path id="Path_81021" data-name="Path 81021" d="M10.462,17.538A.462.462,0,0,1,10,17.077V12.462a.462.462,0,1,1,.923,0v4.615A.462.462,0,0,1,10.462,17.538Z" transform="translate(-3.769 -5.923)" fill="#fff"/>
+    </g>
+  </g>
+</svg>

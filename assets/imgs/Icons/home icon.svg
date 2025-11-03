@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="52" height="51.145" viewBox="0 0 52 51.145">
+  <g id="home_icon" data-name="home icon" transform="translate(-61 -260.07)">
+    <ellipse id="Ellipse_7216" data-name="Ellipse 7216" cx="26" cy="24.5" rx="26" ry="24.5" transform="translate(61 262)" fill="#e7c354"/>
+    <rect id="Rectangle_30487" data-name="Rectangle 30487" width="5" height="50" transform="translate(92.669 260.07) rotate(25)" fill="#fff" opacity="0.08"/>
+    <rect id="Rectangle_30488" data-name="Rectangle 30488" width="5" height="50" transform="translate(99.653 263.504) rotate(24)" fill="#fff" opacity="0.08"/>
+    <g id="vuesax_linear_home-trend-down" data-name="vuesax/linear/home-trend-down" transform="translate(75.56 274)">
+      <g id="home-trend-down">
+        <path id="Vector" d="M7.02.823l-5.39,4.2A4.759,4.759,0,0,0,0,8.343v7.41a4.225,4.225,0,0,0,4.21,4.22H15.79A4.223,4.223,0,0,0,20,15.763V8.483a4.723,4.723,0,0,0-1.8-3.45L12.02.7A4.487,4.487,0,0,0,7.02.823Z" transform="translate(2 2.017)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+        <path id="Vector-2" data-name="Vector" d="M9,5,4.8.8,3.2,3.2,0,0" transform="translate(7.5 11.5)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+        <path id="Vector-3" data-name="Vector" d="M0,2H2V0" transform="translate(14.5 14.5)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+        <path id="Vector-4" data-name="Vector" d="M0,0H24V24H0Z" fill="none" opacity="0"/>
+      </g>
+    </g>
+  </g>
+</svg>
